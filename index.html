@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEFARO</title>
+  <link rel="icon" href="logo.jpg" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-content">
+      <img src="2.gif" alt="Loading..." class="loader-gif">
+      <p class="loading-text">Loading...</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">MEFARO</div>
+    <ul class="navlinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#TheCrew">TheCrew</a></li>
+      <li><a href="#mywork">MyWork</a></li>
+      <li><a href="#myskills">MySkills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle">☰</div>
+  </nav>
+
+  <!-- Home -->
+  <header id="home">
+    <div class="text-box fade-in">
+      <h1>Welcome to My Portfolio</h1>
+      <p>Frontend Developer & Backend Developer</p>
+      <a href="#about" class="hero-btn">Learn More</a>
+    </div>
+
+    <video autoplay muted loop id="hero-video">
+      <source src="1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    
+    <div class="video-fallback"></div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="about-container">
+    
+      <div class="about-image">
+        <img src="logo.jpg" alt="About Image" />
+      </div>
+
+      <div class="about-text">
+        <h3>Frontend Developer & Backend Developer</h3>
+        <p>Blending creativity and logic to design and develop full-stack web experiences. 
+          Focused on smooth visuals, responsive layouts, and efficient systems that work perfectly together.
+          Every line of code brings balance between beauty and performance.
+        </p>
+        <a href="#contact" class="hero-btn2">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Works Section -->
+  <section id=TheCrew>
+    <h2>The Crew</h2>
+    <div class="TheCrew-grid">
+      <div class="TheCrew-card" data-title="MELVIN EL RAISSA RACHMAN" data-desc="Frontend Dev." data-img="https://i.pinimg.com/1200x/bf/c3/f8/bfc3f8c9c3b53eba846a3a1dccc18a8a.jpg">
+        <img src="https://i.pinimg.com/1200x/bf/c3/f8/bfc3f8c9c3b53eba846a3a1dccc18a8a.jpg" alt="Cosplay">
+        <p>MELVIN</p>
+      </div>
+      <div class="TheCrew-card" data-title="FAREL WISNU PRATAMA" data-desc="Project Lead." data-img="https://i.pinimg.com/1200x/08/c6/59/08c659d2b0a1c5925ecbde7da6941bbe.jpg">
+        <img src="https://i.pinimg.com/1200x/08/c6/59/08c659d2b0a1c5925ecbde7da6941bbe.jpg" alt="Fashion">
+        <p>FAREL</p>
+      </div>
+      <div class="TheCrew-card" data-title="RELOVIAN RAHMADAN SANTOSO PUTRA" data-desc="Backend Dev" data-img="https://i.pinimg.com/1200x/db/38/bc/db38bc81464b21a439216a8ddfebf4b7.jpg">
+        <img src="https://i.pinimg.com/1200x/db/38/bc/db38bc81464b21a439216a8ddfebf4b7.jpg" alt="Creative">
+        <p>RELO</p>
+      </div>
+    </div>
+  </section>
+
+<!-- My Work Section -->
+<section id="mywork">
+  <h2>My Work</h2>
+  <div class="mywork-grid">
+    <a href="https://pusakanusantara.netlify.app/" target="_blank" class="mywork-card">
+      <img src="mywork1.png" alt="Portfolio Website">
+      <h3>Pusaka Nusantara</h3>
+      <p>Menyelami kedalaman sejarah dan filosofi senjata tradisional Indonesia yang telah terlupakan waktu.</p>
+    </a>
+    <a href="https://tmrstore.netlify.app/" target="_blank" class="mywork-card">
+      <img src="mywork2.png" alt="E-Commerce Dashboard">
+      <h3>TMR.STORE</h3>
+      <p>Discover Your Style<br>Explore our curated collection of modern fashion essentials</p>
+    </a>
+    <a href="https://idealhealthy.netlify.app/" target="_blank" class="mywork-card">
+      <img src="mywork3.png" alt="Task Manager App">
+      <h3>Sehat Ideal</h3>
+      <p>Sehat Ideal: Edukasi Berat Badan<br>Tingkatkan kualitas hidupmu dengan menjaga berat badan ideal.</p>
+    </a>
+  </div>
+</section>
+
+<!-- My Skills Section -->
+<section id="myskills">
+  <h2>My Skills</h2>
+  <div class="skills-container">
+    <div class="skill-category">
+      <h3>Frontend</h3>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3 / SCSS</li>
+        <li>JavaScript (ES6+)</li>
+        <li>React.js</li>
+        <li>Tailwind CSS</li>
+      </ul>
+    </div>
+    <div class="skill-category">
+      <h3>Backend</h3>
+      <ul>
+        <li>Node.js</li>
+        <li>Express.js</li>
+        <li>RESTful APIs</li>
+        <li>MongoDB</li>
+        <li>MySQL</li>
+      </ul>
+    </div>
+    <div class="skill-category">
+      <h3>Tools & Others</h3>
+      <ul>
+        <li>Git & GitHub</li>
+        <li>VS Code</li>
+        <li>Firebase</li>
+        <li>Responsive Design</li>
+        <li>Postman</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+  <!-- Ready to Collaborate Section -->
+  <section id="collaborate">
+    <div class="collaborate-box">
+      <h2>Ready to Collaborate?</h2>
+      <p>From design to development, every project is a chance to create something bold and meaningful. Let’s turn ideas into reality together.</p>
+      <a href="#contact" class="hero-btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- Modal Popup -->
+  <div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-img" src="" alt="">
+    <div class="modal-caption">
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p style="text-align:center;">You can reach me on Instagram or via email for collaborations </p>
+    
+    <div class="contact-container">
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="hero-btn">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p><strong>Email:</strong> MEFARO@gmail.com</p>
+        <p><strong>Instagram:</strong> @MEFARO</p>
+        <p><strong>tiktok:</strong> @MEFARO</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cookies Consent -->
+  <div id="cookies-popup" class="cookies-popup">
+    <p>
+      🍪 This website uses cookies to ensure you get the best experience on my portfolio.
+    </p>
+    <button id="accept-cookies">Accept</button>
+  </div>
+
+  <div id="chatbot-icon">💬</div>
+
+  <div id="chatbot">
+    <div id="chatbot-header">
+      <div class="header-left">
+        <img src="https://i.pinimg.com/1200x/bf/c3/f8/bfc3f8c9c3b53eba846a3a1dccc18a8a.jpg" class="avatar">
+        <span>Mini Assistant</span>
+      </div>
+      <button id="close-chat">✖</button>
+    </div>
+    <div id="chatbox"></div>
+    <div id="chatbot-input">
+      <input type="text" id="user-input" placeholder="Type a message...">
+      <button id="send-btn">➤</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 MEFARO — All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
